@@ -29,7 +29,7 @@ export const media = {
       900,
     ),
     servicePage: asset(
-      "/images/hero/default-service-page.jpg",
+      "/images/generated/hospital-lobby.svg",
       "Modern international healthcare environment for MedPobeda Group services",
       1600,
       1200,
@@ -37,31 +37,31 @@ export const media = {
   },
   hero: {
     homepage: asset(
-      "/images/hero/medpobeda-healthcare-bridge.jpg",
+      "/images/generated/hero-consultation.svg",
       "MedPobeda Group healthcare coordination between Uzbekistan and India",
       1600,
       1200,
     ),
     about: asset(
-      "/images/hero/about-medpobeda-group.jpg",
+      "/images/generated/coordinator-desk.svg",
       "Healthcare leaders discussing international medical collaboration at MedPobeda Group",
       1600,
       1200,
     ),
     medicalTourism: asset(
-      "/images/hero/medical-tourism-overview.jpg",
+      "/images/generated/hero-consultation.svg",
       "International patient consultation for treatment planning abroad",
       1600,
       1200,
     ),
     internationalPatients: asset(
-      "/images/hero/international-patients-support.jpg",
+      "/images/generated/tashkent-family.svg",
       "Patient family receiving guidance for international healthcare planning",
       1600,
       1200,
     ),
     hospitalPartnerships: asset(
-      "/images/hero/hospital-partnerships-overview.jpg",
+      "/images/generated/hospital-lobby.svg",
       "Hospital leaders discussing cross-border healthcare partnership opportunities",
       1600,
       1200,
@@ -73,7 +73,7 @@ export const media = {
       1200,
     ),
     contact: asset(
-      "/images/hero/contact-coordination-desk.jpg",
+      "/images/generated/coordinator-desk.svg",
       "MedPobeda Group coordination desk supporting patient and institutional inquiries",
       1600,
       1200,
@@ -81,25 +81,25 @@ export const media = {
   },
   medicalTourism: {
     patientSupport: asset(
-      "/images/medical-tourism/international-patient-support.jpg",
+      "/images/generated/interpreter.svg",
       "International patient support and medical tourism coordination",
       1600,
       1200,
     ),
     documentsReview: asset(
-      "/images/medical-tourism/medical-documents-review.jpg",
+      "/images/generated/second-opinion.svg",
       "Medical documents review for treatment planning and specialist referral routing",
       1600,
       1200,
     ),
     travelPlanning: asset(
-      "/images/medical-tourism/travel-planning-for-treatment.jpg",
+      "/images/generated/visa-travel.svg",
       "Travel planning for international patients preparing for treatment abroad",
       1600,
       1200,
     ),
     interpreterAssistance: asset(
-      "/images/medical-tourism/interpreter-assistance.jpg",
+      "/images/generated/interpreter.svg",
       "Interpreter assistance during international patient communication",
       1600,
       1200,
@@ -107,25 +107,25 @@ export const media = {
   },
   hospitals: {
     partnershipDiscussion: asset(
-      "/images/hospitals/hospital-partnership-discussion.jpg",
+      "/images/generated/coordinator-desk.svg",
       "Hospital partnership discussion in a professional healthcare boardroom",
       1600,
       1200,
     ),
     clinicalDiscussion: asset(
-      "/images/hospitals/doctors-clinical-discussion.jpg",
+      "/images/generated/second-opinion.svg",
       "Doctors discussing institutional healthcare collaboration",
       1600,
       1200,
     ),
     modernExterior: asset(
-      "/images/hospitals/modern-hospital-exterior.jpg",
+      "/images/generated/hospital-lobby.svg",
       "Modern hospital exterior representing international healthcare infrastructure",
       1600,
       1200,
     ),
     conference: asset(
-      "/images/hospitals/medical-conference-seminar.jpg",
+      "/images/generated/hospital-lobby.svg",
       "Healthcare conference and institutional cooperation event",
       1600,
       1200,
@@ -133,31 +133,31 @@ export const media = {
   },
   patients: {
     familyConsultation: asset(
-      "/images/patients/patient-family-consultation.jpg",
+      "/images/generated/tashkent-family.svg",
       "Patient family consultation for treatment travel planning",
       1600,
       1200,
     ),
     doctorDiscussion: asset(
-      "/images/patients/doctor-patient-discussion.jpg",
+      "/images/generated/hero-consultation.svg",
       "Doctor and patient discussion about cross-border care options",
       1600,
       1200,
     ),
     appointmentPlanning: asset(
-      "/images/patients/hospital-appointment-planning.jpg",
+      "/images/generated/coordinator-desk.svg",
       "Hospital appointment planning and patient desk coordination",
       1600,
       1200,
     ),
     travelSupport: asset(
-      "/images/patients/travel-support-concept.jpg",
+      "/images/generated/visa-travel.svg",
       "Travel support concept for an international patient journey",
       1600,
       1200,
     ),
     followUpCommunication: asset(
-      "/images/patients/follow-up-communication.jpg",
+      "/images/generated/follow-up.svg",
       "Follow-up communication after an international patient inquiry",
       1600,
       1200,
@@ -165,19 +165,19 @@ export const media = {
   },
   partnerships: {
     leadershipDiscussion: asset(
-      "/images/partnerships/healthcare-leadership-discussion.jpg",
+      "/images/generated/coordinator-desk.svg",
       "Healthcare leadership discussion for hospital partnership development",
       1600,
       1200,
     ),
     institutionalCooperation: asset(
-      "/images/partnerships/institutional-cooperation.jpg",
+      "/images/generated/coordinator-desk.svg",
       "Institutional cooperation meeting for international healthcare planning",
       1600,
       1200,
     ),
     collaborationNetwork: asset(
-      "/images/partnerships/healthcare-collaboration-network.jpg",
+      "/images/generated/tashkent-family.svg",
       "International healthcare bridge connecting Uzbekistan, India, and partner institutions",
       1600,
       1200,
@@ -205,7 +205,7 @@ export const media = {
   },
   legal: {
     medicalDisclaimer: asset(
-      "/images/legal/medical-disclaimer-cover.jpg",
+      "/images/generated/hospital-lobby.svg",
       "Clean hospital interior representing ethical medical information and patient guidance",
       1600,
       1200,
