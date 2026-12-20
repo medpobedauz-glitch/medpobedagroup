@@ -409,7 +409,7 @@ export function PremiumHomePage({
                   <div className="absolute inset-x-8 -top-5 h-24 rounded-full bg-[#38BDF8]/18 blur-3xl" />
                   <div className="section-frame-soft p-3 sm:p-4">
                     <div className="relative overflow-hidden rounded-[2.2rem]">
-                      <div className="relative aspect-[5/6] lg:aspect-[10/11]">
+                      <div className="relative aspect-[4/3] sm:aspect-[5/6] lg:aspect-[10/11]">
                         <Image
                           src={localizedHeroImages.consultation.src}
                           alt={localizedHeroImages.consultation.alt}
@@ -637,13 +637,14 @@ export function PremiumHomePage({
       <section className="section-shell pt-0">
         <div className="container-wide">
           <div className="grid items-center gap-8 lg:grid-cols-[1.02fr_0.98fr]">
-            <div className="grid gap-4 sm:grid-cols-[1.08fr_0.92fr]">
+            <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-[1.08fr_0.92fr]">
               <ImageFrame
                 asset={localizedAboutVisuals[0]}
-                aspectClassName="aspect-[4/5]"
+                aspectClassName="aspect-[16/10] lg:aspect-[4/5]"
+                className="col-span-2 lg:col-span-1"
                 priority
               />
-              <div className="grid gap-4">
+              <div className="col-span-2 grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-1 lg:grid-cols-1">
                 <ImageFrame asset={localizedAboutVisuals[1]} aspectClassName="aspect-[4/3]" />
                 <ImageFrame asset={localizedAboutVisuals[2]} aspectClassName="aspect-[4/3]" />
               </div>

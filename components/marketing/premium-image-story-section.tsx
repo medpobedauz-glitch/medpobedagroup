@@ -23,12 +23,12 @@ export function PremiumImageStorySection({
       <div className="container-wide">
         <div className="section-frame-soft px-4 py-8 sm:px-8 lg:px-10 lg:py-12">
           <div className="grid items-center gap-8 lg:grid-cols-[0.95fr_1.05fr]">
-            <div className="grid gap-4 sm:grid-cols-2">
+            <div className="grid grid-cols-2 gap-3 sm:gap-4">
               {images.map((asset, index) => (
                 <PremiumImageFrame
                   key={asset.src}
                   asset={asset}
-                  aspectClassName={index % 3 === 1 ? "aspect-[4/5]" : "aspect-[4/3]"}
+                  aspectClassName={index % 3 === 1 ? "aspect-[4/3] sm:aspect-[4/5]" : "aspect-[4/3]"}
                   className={index === 2 ? "md:-mt-10" : undefined}
                 />
               ))}

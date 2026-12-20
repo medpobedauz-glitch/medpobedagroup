@@ -121,9 +121,9 @@ export function PremiumPageHero({
               transition={{ duration: 0.9, delay: 0.08, ease: easeOutExpo }}
               className="relative"
             >
-              <div className="grid gap-4 lg:grid-cols-[1.15fr_0.85fr]">
-                <PremiumImageFrame asset={images[0]} aspectClassName="aspect-[4/5]" priority />
-                <div className="grid gap-4">
+              <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-[1.15fr_0.85fr]">
+                <PremiumImageFrame asset={images[0]} aspectClassName="aspect-[16/10] lg:aspect-[4/5]" className="col-span-2 lg:col-span-1" priority />
+                <div className="col-span-2 grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-1 lg:grid-cols-1">
                   <PremiumImageFrame asset={images[1]} aspectClassName="aspect-[4/3]" priority />
                   <PremiumImageFrame asset={images[2]} aspectClassName="aspect-[4/3]" priority />
                 </div>

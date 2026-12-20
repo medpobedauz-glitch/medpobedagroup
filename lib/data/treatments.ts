@@ -69,11 +69,17 @@ const categoryHospitals: Record<string, string[]> = {
 };
 
 const categoryImages: Record<string, string> = {
-  Cardiology: "/images/medical-tourism/medical-documents-review.jpg",
-  Oncology: "/images/hospitals/doctors-clinical-discussion.jpg",
-  Neurosciences: "/images/patients/doctor-patient-discussion.jpg",
-  Orthopaedics: "/images/medical-tourism/international-patient-support.jpg",
-  "Organ Transplant": "/images/hospitals/medical-conference-seminar.jpg",
+  Cardiology: "/images/generated/cardiology.svg",
+  Oncology: "/images/generated/oncology.svg",
+  Neurosciences: "/images/generated/neurosurgery.svg",
+  Orthopaedics: "/images/generated/orthopaedics.svg",
+  "Organ Transplant": "/images/generated/transplant.svg",
+  Gastroenterology: "/images/generated/gastroenterology.svg",
+  Nephrology: "/images/generated/urology.svg",
+  Gynecology: "/images/generated/fertility.svg",
+  Fertility: "/images/generated/fertility.svg",
+  Pediatrics: "/images/generated/pediatrics.svg",
+  Neurology: "/images/generated/neurology.svg",
 };
 
 const seeds: Seed[] = [
@@ -158,7 +164,7 @@ function createTreatment(seed: Seed, index: number): Treatment {
       description: `Explore ${seed.name} in India with suitable hospitals, expected stay, recovery, and full international patient support from MedPobeda Group.`,
       keywords: [`${seed.name} in India`, `${seed.name} cost India`, `${seed.name} hospitals`, seed.specialty, "medical tourism India"],
     },
-    heroImage: categoryImages[seed.category] ?? "/images/medical-tourism/international-patient-support.jpg",
+    heroImage: categoryImages[seed.category] ?? "/images/generated/hero-consultation.svg",
     icon: seed.icon,
     featured: seed.featured ?? false,
     popular: seed.popular ?? false,

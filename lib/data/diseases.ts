@@ -210,7 +210,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-chennai", "kims-secunderabad", "medanta-gurugram", "fortis-escorts-delhi", "geims-dehradun", "max-saket"],
     doctors: ["dr-naresh-trehan"],
     article: "cardiology-treatment-abroad-planning-guide",
-    heroImage: "/images/medical-tourism/medical-documents-review.jpg",
+    heroImage: "/images/generated/cardiology.svg",
     icon: "HeartPulse",
   },
   Neurology: {
@@ -247,7 +247,7 @@ const categoryProfiles = {
     hospitals: ["kims-secunderabad", "apollo-hospitals-chennai", "medanta-gurugram", "fortis-memorial-gurugram", "geims-dehradun"],
     doctors: ["dr-sandeep-vaishya"],
     article: "second-medical-opinion-international-patients-guide",
-    heroImage: "/images/patients/doctor-patient-discussion.jpg",
+    heroImage: "/images/generated/neurology.svg",
     icon: "Brain",
   },
   Oncology: {
@@ -284,7 +284,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-chennai", "yashoda-hospitals-somajiguda", "fortis-memorial-gurugram", "aster-medcity-kochi", "mgm-healthcare-chennai"],
     doctors: ["dr-tejinder-kataria"],
     article: "oncology-treatment-abroad-patient-guide",
-    heroImage: "/images/hospitals/doctors-clinical-discussion.jpg",
+    heroImage: "/images/generated/oncology.svg",
     icon: "Microscope",
   },
   Orthopaedics: {
@@ -321,7 +321,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-chennai", "fortis-memorial-gurugram", "max-saket", "manipal-hospital-old-airport-road", "kims-secunderabad"],
     doctors: [],
     article: "how-to-choose-hospital-for-treatment-abroad",
-    heroImage: "/images/medical-tourism/international-patient-support.jpg",
+    heroImage: "/images/generated/orthopaedics.svg",
     icon: "Bone",
   },
   Nephrology: {
@@ -358,7 +358,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-chennai", "medanta-gurugram", "kims-secunderabad", "fortis-memorial-gurugram"],
     doctors: [],
     article: "organ-transplant-coordination-family-guide",
-    heroImage: "/images/medical-tourism/medical-documents-review.jpg",
+    heroImage: "/images/generated/urology.svg",
     icon: "Droplets",
   },
   Urology: {
@@ -395,7 +395,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-chennai", "medanta-gurugram", "kims-secunderabad", "max-saket"],
     doctors: [],
     article: "second-medical-opinion-international-patients-guide",
-    heroImage: "/images/patients/doctor-patient-discussion.jpg",
+    heroImage: "/images/generated/urology.svg",
     icon: "Stethoscope",
   },
   Gastroenterology: {
@@ -432,7 +432,7 @@ const categoryProfiles = {
     hospitals: ["rela-hospital-chennai", "apollo-hospitals-chennai", "medanta-gurugram", "kims-secunderabad", "gleneagles-hospital-chennai"],
     doctors: ["dr-adarsh-chaudhary"],
     article: "how-international-patients-can-prepare-for-treatment-in-india",
-    heroImage: "/images/hospitals/medical-conference-seminar.jpg",
+    heroImage: "/images/generated/gastroenterology.svg",
     icon: "Stethoscope",
   },
   Endocrinology: {
@@ -469,7 +469,7 @@ const categoryProfiles = {
     hospitals: ["medanta-gurugram", "apollo-hospitals-chennai", "max-saket", "kims-secunderabad"],
     doctors: [],
     article: "second-medical-opinion-international-patients-guide",
-    heroImage: "/images/patients/doctor-patient-discussion.jpg",
+    heroImage: "/images/generated/second-opinion.svg",
     icon: "Activity",
   },
   Pulmonology: {
@@ -506,7 +506,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-chennai", "medanta-gurugram", "fortis-memorial-gurugram", "kims-secunderabad", "aster-medcity-kochi"],
     doctors: [],
     article: "how-international-patients-can-prepare-for-treatment-in-india",
-    heroImage: "/images/medical-tourism/international-patient-support.jpg",
+    heroImage: "/images/generated/diagnostics.svg",
     icon: "Wind",
   },
   Gynecology: {
@@ -543,7 +543,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-hyderabad", "yashoda-hospitals-somajiguda", "kims-kondapur", "max-saket"],
     doctors: [],
     article: "second-medical-opinion-international-patients-guide",
-    heroImage: "/images/patients/patient-family-consultation.jpg",
+    heroImage: "/images/generated/fertility.svg",
     icon: "HeartHandshake",
   },
   Fertility: {
@@ -580,7 +580,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-chennai", "kims-kondapur", "manipal-hospital-old-airport-road", "aster-medcity-kochi"],
     doctors: [],
     article: "questions-before-traveling-for-treatment-abroad",
-    heroImage: "/images/patients/patient-family-consultation.jpg",
+    heroImage: "/images/generated/fertility.svg",
     icon: "Baby",
   },
   Ophthalmology: {
@@ -617,7 +617,7 @@ const categoryProfiles = {
     hospitals: ["apollo-hospitals-chennai", "medanta-gurugram", "kims-secunderabad", "manipal-hospital-old-airport-road"],
     doctors: [],
     article: "how-to-choose-hospital-for-treatment-abroad",
-    heroImage: "/images/patients/doctor-patient-discussion.jpg",
+    heroImage: "/images/generated/diagnostics.svg",
     icon: "Eye",
   },
 } satisfies Record<string, CategoryProfile>;
