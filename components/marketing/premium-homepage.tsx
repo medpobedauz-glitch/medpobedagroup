@@ -16,8 +16,10 @@ import {
   Hospital,
   Languages,
   MapPin,
+  MessageCircle,
   Plane,
   PhoneCall,
+  Send,
   ShieldCheck,
   Stethoscope,
   UserRound,
@@ -25,13 +27,14 @@ import {
 
 import { CTAButton } from "@/components/marketing/cta-button";
 import { HomeContactSection } from "@/components/marketing/home-contact-section";
+import { HomeFunnel } from "@/components/marketing/home-funnel";
 import { PremiumCard } from "@/components/marketing/premium-card";
 import { FAQAccordion } from "@/components/shared/faq-accordion";
 import { SectionHeader } from "@/components/marketing/section-header";
-import { useMessages } from "@/lib/i18n";
+import { useLocale, useMessages } from "@/lib/i18n";
 import { getPremiumImage } from "@/lib/images";
 import { easeOutExpo } from "@/lib/motion";
-import { siteConfig } from "@/lib/site";
+import { getTelegramUrl, getWhatsAppUrl, siteConfig } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 type PremiumHomePageProps = {
@@ -192,12 +195,35 @@ function ImageFrame({
   );
 }
 
+const heroCtaCopy = {
+  en: {
+    whatsapp: "WhatsApp us",
+    telegram: "Telegram",
+    secondOpinion: "Get free second opinion",
+    trustLine: "Led by Dr Ravi Jyran from Tashkent — registered Uzbekistan company, reply in your language within 24 hours on working days.",
+  },
+  ru: {
+    whatsapp: "Написать в WhatsApp",
+    telegram: "Telegram",
+    secondOpinion: "Бесплатное второе мнение",
+    trustLine: "Под руководством доктора Рави Джирана из Ташкента — зарегистрированная компания в Узбекистане, ответ на вашем языке в течение 24 часов в рабочие дни.",
+  },
+  uz: {
+    whatsapp: "WhatsAppda yozish",
+    telegram: "Telegram",
+    secondOpinion: "Bepul ikkinchi fikr olish",
+    trustLine: "Doktor Ravi Jyran rahbarligida Toshkentdan — O'zbekistonda ro'yxatdan o'tgan kompaniya, ish kunlari 24 soat ichida sizning tilingizda javob.",
+  },
+} as const;
+
 export function PremiumHomePage({
   honeypotField,
   submittedType,
   hasError = false,
 }: PremiumHomePageProps) {
   const messages = useMessages();
+  const locale = useLocale();
+  const heroCta = heroCtaCopy[locale as keyof typeof heroCtaCopy] ?? heroCtaCopy.ru;
   const page = messages.pages.home;
   const internationalPatientCareLabel = messages.chrome.navigation.medicalTourism;
 
@@ -313,23 +339,37 @@ export function PremiumHomePage({
                   {page.hero.description}
                 </p>
 
-                <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-                  <CTAButton
-                    href="/international-patient-care"
-                    label={page.hero.primaryCta}
-                    variant="hero"
-                    size="2xl"
-                    icon="arrow-right"
-                  />
-                  <CTAButton
-                    href="/hospital-partnerships"
-                    label={page.hero.secondaryCta}
-                    variant="surface"
-                    size="2xl"
-                    icon="arrow-up-right"
-                    className="border-[#C7DCF9] bg-white/92 text-[#0B1F4D]"
-                  />
+                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <a
+                    href={getWhatsAppUrl()}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex min-h-[56px] items-center justify-center gap-2 rounded-full bg-[#22C55E] px-7 text-base font-bold text-white shadow-[0_18px_40px_rgba(34,197,94,0.32)] transition hover:-translate-y-0.5"
+                  >
+                    <MessageCircle className="h-5 w-5" />
+                    {heroCta.whatsapp}
+                  </a>
+                  <a
+                    href={getTelegramUrl()}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex min-h-[56px] items-center justify-center gap-2 rounded-full bg-[#229ED9] px-7 text-base font-bold text-white shadow-[0_18px_40px_rgba(34,158,217,0.32)] transition hover:-translate-y-0.5"
+                  >
+                    <Send className="h-5 w-5" />
+                    {heroCta.telegram}
+                  </a>
+                  <a
+                    href="#get-opinion"
+                    className="inline-flex min-h-[56px] items-center justify-center gap-2 rounded-full border border-[#C7DCF9] bg-white px-7 text-base font-bold text-[#0B1F4D] shadow-[0_14px_36px_rgba(7,27,58,0.08)] transition hover:-translate-y-0.5"
+                  >
+                    {heroCta.secondOpinion}
+                    <ArrowRight className="h-5 w-5 text-[#1D4ED8]" />
+                  </a>
                 </div>
+                <p className="mt-5 flex max-w-2xl items-start gap-2 text-sm font-medium leading-7 text-[#334155]">
+                  <ShieldCheck className="mt-1 h-4 w-4 shrink-0 text-[#1D4ED8]" />
+                  {heroCta.trustLine}
+                </p>
 
                 <div className="mt-8 flex flex-wrap gap-3">
                   {page.hero.infoCards.map((item) => (
@@ -438,6 +478,12 @@ export function PremiumHomePage({
           </div>
         </div>
       </section>
+
+      <HomeFunnel
+        honeypotField={honeypotField}
+        submittedType={submittedType}
+        hasError={hasError}
+      />
 
       <section className="section-shell-compact pt-2">
         <div className="container-wide">
