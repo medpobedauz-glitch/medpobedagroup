@@ -127,7 +127,7 @@ export default function DiseasesPage() {
       <PremiumPageHero
         eyebrow="Disease & Condition Directory"
         title="Understand a condition and find the right treatment pathway in India"
-        description="Search practical condition guides and connect each medical need with relevant specialties, treatments, doctors, and partner hospitals—with coordinated support for international patients."
+        description="Search practical condition guides and connect each medical need with relevant specialties, treatments, doctors, and hospitals in India—with coordinated support for international patients."
         highlights={[
           "Condition-Led Search",
           "Treatment & Specialty Matching",

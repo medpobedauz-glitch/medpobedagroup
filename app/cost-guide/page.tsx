@@ -47,7 +47,7 @@ export default function CostGuidePage() {
     "@type": "ItemList",
     name: "Medical Treatment Cost Guide for India",
     description:
-      "Starting prices for major medical procedures available in India through MedPobeda Group's partner hospitals.",
+      "Starting prices for major medical procedures available at leading hospitals in India that MedPobeda Group coordinates with.",
     numberOfItems: costGuideData.length,
     itemListElement: costGuideData.map((item, index) => ({
       "@type": "ListItem",

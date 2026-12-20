@@ -80,7 +80,7 @@ const benefitItems = [
     icon: Building2,
     title: "Hospital-linked guidance",
     description:
-      "Compare suitable partner hospitals by treatment, specialty, preferred city, and international patient support.",
+      "Compare suitable hospitals in India by treatment, specialty, preferred city, and international patient support.",
   },
   {
     icon: FileCheck2,

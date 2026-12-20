@@ -47,7 +47,7 @@ export default function SpecialtyPage({ params }: Props) {
         eyebrow="Medical Specialty"
         title={`${specialty.name} in India`}
         description={`Explore related doctors, hospitals, and treatment pathways with coordinated support for international patients.`}
-        highlights={["Specialist Doctors", "Partner Hospitals", "Treatment Pathways"]}
+        highlights={["Specialist Doctors", "Hospitals in India", "Treatment Pathways"]}
         primaryCta={{ href: "/international-patient-care", label: "Book Free Consultation" }}
         secondaryCta={{ href: "/doctors", label: "Search Doctors" }}
         images={[

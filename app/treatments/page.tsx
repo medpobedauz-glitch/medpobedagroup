@@ -150,7 +150,7 @@ export default function TreatmentsPage() {
         <div className="container-wide">
           <div className="mb-10 max-w-3xl">
             <span className="section-kicker">Complete Treatment Directory</span>
-            <h2 className="mt-5 heading-section">Search treatments, procedures, specialties, and partner hospitals</h2>
+            <h2 className="mt-5 heading-section">Search treatments, procedures, specialties, and hospitals in India</h2>
             <p className="mt-4 body-lg">
               Explore detailed treatment pathways and connect each medical need with suitable hospitals and international patient support.
             </p>

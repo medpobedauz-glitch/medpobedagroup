@@ -9,9 +9,9 @@ import { createBreadcrumbSchema, createWebPageSchema } from "@/lib/schema";
 
 export function generateMetadata(): Metadata {
   return createMetadata({
-    title: "Patient Success Stories | Real Results from Medical Tourism to India",
+    title: "Patient Stories | Treatment Journeys from Central Asia to India",
     description:
-      "Read real patient success stories from Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan, and Turkmenistan who received world-class medical treatment in India through MedPobeda Group.",
+      "Patient stories from Uzbekistan and Central Asia, shared with permission, about treatment coordination in India through MedPobeda Group.",
     path: "/success-stories",
     keywords: [
       "medical tourism success stories",
@@ -31,9 +31,9 @@ export default function SuccessStoriesPage() {
   ]);
 
   const pageSchema = createWebPageSchema({
-    name: "Patient Success Stories",
+    name: "Patient Stories",
     description:
-      "Real patient success stories from Central Asia who received medical treatment in India.",
+      "Patient stories from Central Asia shared with permission.",
     path: "/success-stories",
     type: "CollectionPage",
   });
