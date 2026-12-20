@@ -27,7 +27,7 @@ export async function getTrustStats(): Promise<TrustStat[]> {
     },
     {
       value: `${Math.max(hospitalCount, 20)}+`,
-      label: "Partner Hospitals",
+      label: "Hospitals in India",
       description: "JCI & NABH accredited hospitals across India with international patient desks.",
     },
     {

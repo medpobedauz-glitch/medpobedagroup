@@ -33,7 +33,7 @@ export const localeLabels: Record<AppLocale, string> = {
 export const localeFlags: Record<AppLocale, string> = {
   uz: "🇺🇿",
   ky: "🇰🇬",
-  en: "🇮🇳",
+  en: "🇬🇧",
   kk: "🇰🇿",
   tg: "🇹🇯",
   tk: "🇹🇲",

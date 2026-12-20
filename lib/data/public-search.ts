@@ -50,7 +50,7 @@ const STATIC_PAGES: PublicSearchItem[] = [
     id: "page-treatments",
     type: "page",
     title: "Treatments",
-    description: "Browse the full catalogue of treatments we coordinate across our partner hospitals.",
+    description: "Browse the full catalogue of treatments we coordinate with hospitals in India.",
     href: "/treatments",
     keywords: ["treatments", "procedures", "catalog", "services"],
   },
@@ -80,7 +80,7 @@ const STATIC_PAGES: PublicSearchItem[] = [
   {
     id: "page-hospitals",
     type: "page",
-    title: "Partner Hospitals",
+    title: "Hospitals in India",
     description: "JCI and NABH-accredited hospitals we coordinate with in India.",
     href: "/hospitals",
     keywords: ["hospitals", "partners", "jci", "nabh", "accredited"],

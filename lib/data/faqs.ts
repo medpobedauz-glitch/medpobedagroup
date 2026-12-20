@@ -131,7 +131,7 @@ export const allFAQs: FAQItem[] = [
   // ─── Hospital Selection (7 FAQs) ────────────────────────────────
   {
     id: "hospital-1",
-    question: "How does MedPobeda select partner hospitals?",
+    question: "How does MedPobeda select hospitals in India?",
     answer:
       "We partner only with hospitals that hold JCI (Joint Commission International) or NABH (National Accreditation Board for Hospitals) accreditation. We evaluate hospitals based on infrastructure, specialist expertise, international patient services, success rates, patient reviews, and hygiene standards.",
     category: "Hospital Selection",
@@ -140,21 +140,21 @@ export const allFAQs: FAQItem[] = [
     id: "hospital-2",
     question: "Can I choose which hospital I want to go to?",
     answer:
-      "Yes, absolutely. While we recommend hospitals based on your specific treatment needs, you have the final choice. We provide detailed profiles of our partner hospitals including specialties, success rates, patient reviews, and cost comparisons to help you make an informed decision.",
+      "Yes, absolutely. While we recommend hospitals based on your specific treatment needs, you have the final choice. We provide detailed profiles of the hospitals we coordinate with including specialties, success rates, patient reviews, and cost comparisons to help you make an informed decision.",
     category: "Hospital Selection",
   },
   {
     id: "hospital-3",
-    question: "Do partner hospitals have international patient departments?",
+    question: "Do hospitals in India have international patient departments?",
     answer:
-      "Yes, all our partner hospitals have dedicated International Patient Departments with multilingual staff. They provide services including international admissions, visa assistance letters, language interpreters, international cuisine options, and cultural liaison services.",
+      "Yes, the leading hospitals we coordinate with have dedicated International Patient Departments with multilingual staff. They provide services including international admissions, visa assistance letters, language interpreters, international cuisine options, and cultural liaison services.",
     category: "Hospital Selection",
   },
   {
     id: "hospital-4",
     question: "What if I'm not satisfied with the hospital after arrival?",
     answer:
-      "Your satisfaction is our priority. If you have concerns about the hospital after arrival, MedPobeda can facilitate a transfer to another partner hospital. We work with 20+ hospitals across India, so alternatives are always available. However, we carefully match patients to hospitals beforehand to prevent this situation.",
+      "Your satisfaction is our priority. If you have concerns about the hospital after arrival, MedPobeda can facilitate a transfer to another hospital. We coordinate with leading hospitals across India, so alternatives are always available. However, we carefully match patients to hospitals beforehand to prevent this situation.",
     category: "Hospital Selection",
   },
   {
@@ -168,14 +168,14 @@ export const allFAQs: FAQItem[] = [
     id: "hospital-6",
     question: "Are the doctors in Indian hospitals qualified?",
     answer:
-      "Indian doctors are among the most qualified in the world. Many trained at prestigious institutions in the US, UK, and Europe. Our partner hospital doctors hold MD, DM, MCh, and fellowship qualifications from recognized institutions. We provide detailed doctor profiles including qualifications, experience, and specializations.",
+      "Indian doctors are among the most qualified in the world. Many trained at prestigious institutions in the US, UK, and Europe. Doctors at these hospitals hold MD, DM, MCh, and fellowship qualifications from recognized institutions. We provide detailed doctor profiles including qualifications, experience, and specializations.",
     category: "Hospital Selection",
   },
   {
     id: "hospital-7",
     question: "Can I get a second opinion before deciding on treatment?",
     answer:
-      "Yes, and we strongly encourage it. MedPobeda offers free initial second opinion services where our medical advisors review your reports and provide preliminary guidance. We can also arrange virtual consultations with specialists at our partner hospitals before you commit to traveling.",
+      "Yes, and we strongly encourage it. MedPobeda offers free initial second opinion services where our medical advisors review your reports and provide preliminary guidance. We can also arrange virtual consultations with specialists at hospitals in India before you commit to traveling.",
     category: "Hospital Selection",
   },
 
@@ -323,7 +323,7 @@ export const allFAQs: FAQItem[] = [
     id: "payment-5",
     question: "Do you accept payment via international bank transfer?",
     answer:
-      "Yes, international wire transfers (SWIFT) are accepted by most partner hospitals. MedPobeda provides bank details and assists with the transfer process. We also help you understand any bank charges and ensure the hospital receives the correct amount.",
+      "Yes, international wire transfers (SWIFT) are accepted by most hospitals in India. MedPobeda provides bank details and assists with the transfer process. We also help you understand any bank charges and ensure the hospital receives the correct amount.",
     category: "Payment",
   },
 
@@ -353,7 +353,7 @@ export const allFAQs: FAQItem[] = [
     id: "treatment-4",
     question: "What if I need emergency medical care during my stay?",
     answer:
-      "Our 24/7 support team is always available for emergencies. We have direct contacts at all partner hospitals for emergency admissions. We also provide emergency contact numbers for our coordinators and the hospital's international patient helpline.",
+      "Our 24/7 support team is always available for emergencies. We have contacts at hospitals we coordinate with for emergency admissions. We also provide emergency contact numbers for our coordinators and the hospital's international patient helpline.",
     category: "Treatment Process",
   },
   {
@@ -376,7 +376,7 @@ export const allFAQs: FAQItem[] = [
     id: "insurance-2",
     question: "Do Indian hospitals accept international insurance?",
     answer:
-      "Some partner hospitals have tie-ups with international insurance companies for cashless treatment. However, many require upfront payment with reimbursement from your insurer. MedPobeda helps verify insurance acceptance and facilitates claim documentation.",
+      "Some hospitals in India have tie-ups with international insurance companies for cashless treatment. However, many require upfront payment with reimbursement from your insurer. MedPobeda helps verify insurance acceptance and facilitates claim documentation.",
     category: "Insurance",
   },
   {
@@ -399,7 +399,7 @@ export const allFAQs: FAQItem[] = [
     id: "general-1",
     question: "Is it safe to travel to India for medical treatment?",
     answer:
-      "India is one of the world's leading medical tourism destinations, with millions of international patients visiting annually. Our partner hospitals maintain international safety standards. MedPobeda ensures your safety through verified hospitals, pre-screened accommodations, and 24/7 local support.",
+      "India is one of the world's leading medical tourism destinations, with millions of international patients visiting annually. Leading hospitals in India maintain international safety standards. MedPobeda supports your safety through carefully selected hospitals, pre-screened accommodations, and 24/7 local support.",
     category: "General",
   },
   {

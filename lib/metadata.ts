@@ -54,6 +54,9 @@ export function createMetadata({
   section,
   tags,
 }: CreateMetadataParams): Metadata {
+  // Page titles often already end with "| MedPobeda Group"; the root layout
+  // template appends the brand again, so strip it here to avoid duplication.
+  const cleanTitle = title.replace(/\s*\|\s*MedPobeda Group\s*$/i, "");
   const normalizedPath = locale ? stripLocaleFromPath(path) : path;
   const localizedPath = locale ? localizePath(normalizedPath, locale) : path;
   const url = absoluteUrl(localizedPath);
@@ -77,12 +80,12 @@ export function createMetadata({
       };
 
   return {
-    title,
+    title: cleanTitle,
     description,
     keywords: [...defaultKeywords, ...keywords],
     alternates,
     openGraph: {
-      title: ogTitle ?? title,
+      title: ogTitle ?? cleanTitle,
       description: ogDescription ?? description,
       url,
       siteName: siteConfig.name,
@@ -104,7 +107,7 @@ export function createMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: ogTitle ?? title,
+      title: ogTitle ?? cleanTitle,
       description: ogDescription ?? description,
       images: [imageUrl],
     },

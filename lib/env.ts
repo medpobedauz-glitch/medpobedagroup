@@ -6,10 +6,10 @@ const envSchema = z.object({
     .string()
     .min(32)
     .default("change-this-to-a-long-random-secret-key"),
-  ADMIN_EMAIL: z.string().email().default("info@medpobedagroup.uz"),
+  ADMIN_EMAIL: z.string().email().default("medpobedagroup@gmail.com"),
   ADMIN_PASSWORD: z.string().min(12).default("ChangeThisPassword123!"),
   ADMIN_BOOTSTRAP_NAME: z.string().default("MedPobeda Admin"),
-  ADMIN_BOOTSTRAP_EMAIL: z.string().email().default("info@medpobedagroup.uz"),
+  ADMIN_BOOTSTRAP_EMAIL: z.string().email().default("medpobedagroup@gmail.com"),
   ADMIN_BOOTSTRAP_PASSWORD: z.string().min(12).default("ChangeThisPassword123!"),
   UPLOAD_ROOT: z.string().default("./storage/uploads/private"),
   MAX_UPLOAD_SIZE_MB: z.coerce.number().int().positive().default(10),

@@ -1,7 +1,7 @@
 export const siteConfig = {
   companyName: "MedPobeda Group",
   legalName: "MedPobeda Group MCHJ",
-  email: "info@medpobedagroup.uz",
+  email: "medpobedagroup@gmail.com",
   phone: "+998 91 012 40 43",
   whatsapp: "+998910124043",
   whatsappUrl: "https://wa.me/998910124043",
