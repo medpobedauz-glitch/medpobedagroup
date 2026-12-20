@@ -63,12 +63,12 @@ export default function HospitalsPage() {
         floatingCards={["Cardiology", "Oncology", "Transplants", "Robotic Surgery"]}
         accentLabel="MedPobeda Hospital Directory"
       />
-      <KimsNetworkSection hospitals={hospitals} />
       <section className="section-shell pt-0">
         <div className="container-wide">
           <HospitalDirectory hospitals={hospitals} />
         </div>
       </section>
+      <KimsNetworkSection hospitals={hospitals} />
       <PremiumCtaBanner
         eyebrow="Hospital Guidance"
         title="Need help choosing the right hospital?"
