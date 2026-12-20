@@ -131,6 +131,48 @@ const defaultTreatments: HospitalTreatment[] = [
   "Robotic Surgery",
 ];
 
+// Department strengths per hospital, used by the state/department filters on /hospitals.
+const hospitalSpecialtiesBySlug: Record<string, HospitalSpecialty[]> = {
+  "apollo-hospitals-chennai": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Pediatrics", "Critical Care"],
+  "apollo-hospitals-hyderabad": ["Cardiology", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Urology", "Critical Care"],
+  "apollo-indraprastha-delhi": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Kidney Transplant", "Gastroenterology", "Urology", "Critical Care"],
+  "fortis-memorial-gurugram": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Kidney Transplant", "Gastroenterology", "Urology", "Critical Care"],
+  "fortis-hospital-bannerghatta": ["Cardiology", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Gastroenterology", "Urology", "Critical Care"],
+  "medanta-gurugram": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Joint Replacement", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Urology", "Pulmonology", "Endocrinology", "Critical Care"],
+  "medanta-lucknow": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Gastroenterology", "Urology", "Critical Care"],
+  "max-saket": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Kidney Transplant", "Gastroenterology", "Urology", "Critical Care"],
+  "max-shalimar-bagh": ["Cardiology", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Gastroenterology", "Urology", "Critical Care"],
+  "max-vaishali": ["Cardiology", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Gastroenterology", "Critical Care"],
+  "manipal-hospital-old-airport-road": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Kidney Transplant", "Gastroenterology", "Pediatrics", "Critical Care"],
+  "narayana-health-city": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Kidney Transplant", "Gastroenterology", "Pediatrics", "Critical Care"],
+  "artemis-hospital-gurugram": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Gastroenterology", "Urology", "Critical Care"],
+  "blk-max-delhi": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Kidney Transplant", "Gastroenterology", "Urology", "Critical Care"],
+  "aster-medcity-kochi": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Pediatrics", "Critical Care"],
+  "yashoda-hospitals-somajiguda": ["Cardiology", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Gastroenterology", "Urology", "Critical Care"],
+  "care-hospitals-banjara-hills": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Gastroenterology", "Critical Care"],
+  "mgm-healthcare-chennai": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Critical Care"],
+  "gleneagles-hospital-chennai": ["Cardiology", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Critical Care"],
+  "kauvery-hospital-alwarpet": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Gastroenterology", "Critical Care"],
+  "amrita-hospital-faridabad": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Pediatrics", "Critical Care"],
+  "kokilaben-hospital-mumbai": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Pediatrics", "Critical Care"],
+  "sir-ganga-ram-hospital": ["Cardiology", "Cardiac Surgery", "Neurology", "Neurosurgery", "Oncology", "Orthopaedics", "Liver Transplant", "Kidney Transplant", "Gastroenterology", "Urology", "Critical Care"],
+  "geims-dehradun": ["Cardiology", "Neurology", "Orthopaedics", "Gastroenterology", "General Surgery", "Pediatrics", "Obstetrics", "Gynecology", "Critical Care", "Emergency Medicine"],
+};
+
+const kimsDefaultSpecialties: HospitalSpecialty[] = [
+  "Cardiology",
+  "Cardiac Surgery",
+  "Neurology",
+  "Neurosurgery",
+  "Oncology",
+  "Orthopaedics",
+  "Gastroenterology",
+  "Nephrology",
+  "Urology",
+  "Pediatrics",
+  "Critical Care",
+];
+
 const hospitalImage = "/images/hospitals/modern-hospital-exterior.jpg";
 const hospitalGallery = [
   "/images/hospitals/modern-hospital-exterior.jpg",
@@ -139,7 +181,10 @@ const hospitalGallery = [
 ];
 
 function createHospital(seed: HospitalSeed): Hospital {
-  const specialties = seed.specialties ?? defaultSpecialties;
+  const specialties =
+    seed.specialties ??
+    hospitalSpecialtiesBySlug[seed.slug] ??
+    (seed.groupSlug === "kims" ? kimsDefaultSpecialties : defaultSpecialties);
   const treatments = seed.treatments ?? defaultTreatments;
   const shortDescription =
     seed.shortDescription ??
