@@ -17,19 +17,33 @@ export function HospitalCard({
 
   return (
     <Card className="flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-slate-200 shadow-sm">
-      <div className="relative flex h-36 items-center justify-center bg-gradient-to-br from-blue-50 to-sky-50 p-5">
-        {hospital.logo ? (
-          <Image
-            src={hospital.logo}
-            alt={`${hospital.name} logo`}
-            width={150}
-            height={84}
-            className="max-h-20 w-auto object-contain"
+      <div className="relative h-44 overflow-hidden bg-gradient-to-br from-blue-50 to-sky-50 sm:h-48">
+        {hospital.featuredImage ? (
+          // Plain img: hospital photos are SVG wrappers with embedded JPEG,
+          // which next/image optimizer rejects.
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={hospital.featuredImage}
+            alt={`${hospital.name}, ${hospital.city}`}
             loading="lazy"
+            className="h-full w-full object-cover"
           />
+        ) : hospital.logo ? (
+          <div className="flex h-full items-center justify-center p-5">
+            <Image
+              src={hospital.logo}
+              alt={`${hospital.name} logo`}
+              width={150}
+              height={84}
+              className="max-h-20 w-auto object-contain"
+              loading="lazy"
+            />
+          </div>
         ) : (
-          <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white">
-            <Building2 className="h-8 w-8" aria-hidden="true" />
+          <div className="flex h-full items-center justify-center">
+            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white">
+              <Building2 className="h-8 w-8" aria-hidden="true" />
+            </div>
           </div>
         )}
       </div>

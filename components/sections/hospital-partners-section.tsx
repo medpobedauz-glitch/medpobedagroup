@@ -43,8 +43,17 @@ export function HospitalPartnersSection({
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {partners.map((partner, index) => (
             <motion.article key={partner.id} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: index * 0.05, ease: easeOutExpo }} className="flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-[#D6E8FF] bg-white/90 shadow-[0_18px_48px_rgba(7,27,58,0.06)]">
-              <div className="relative flex h-32 items-center justify-center bg-gradient-to-br from-blue-50 to-sky-50 p-5">
-                {partner.logo ? <Image src={partner.logo} alt={`${partner.name} logo`} width={120} height={70} loading="lazy" className="max-h-20 w-auto object-contain" /> : <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white"><Building2 className="h-8 w-8" /></div>}
+              <div className="relative h-40 overflow-hidden bg-gradient-to-br from-blue-50 to-sky-50">
+                {partner.featuredImage ? (
+                  // Plain img: hospital photos are SVG wrappers with embedded JPEG,
+                  // which next/image optimizer rejects.
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={partner.featuredImage} alt={`${partner.name}, ${partner.city}`} loading="lazy" className="h-full w-full object-cover" />
+                ) : partner.logo ? (
+                  <div className="flex h-full items-center justify-center p-5"><Image src={partner.logo} alt={`${partner.name} logo`} width={120} height={70} loading="lazy" className="max-h-20 w-auto object-contain" /></div>
+                ) : (
+                  <div className="flex h-full items-center justify-center"><div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white"><Building2 className="h-8 w-8" /></div></div>
+                )}
               </div>
               <div className="flex flex-1 flex-col p-5">
                 <h3 className="text-lg font-semibold text-[#0B1F4D]">{partner.name}</h3>
