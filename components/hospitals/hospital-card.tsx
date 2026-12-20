@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Building2, MapPin } from "lucide-react";
@@ -5,6 +7,8 @@ import { ArrowRight, Building2, MapPin } from "lucide-react";
 import type { Hospital } from "@/lib/data/hospitals";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
+import { localizePath } from "@/lib/i18n/config";
+import { useLocale } from "@/lib/i18n/provider";
 
 export function HospitalCard({
   hospital,
@@ -14,6 +18,7 @@ export function HospitalCard({
   sourceDiseaseSlug?: string;
 }) {
   const Heading = sourceDiseaseSlug ? "h3" : "h2";
+  const locale = useLocale();
 
   return (
     <Card className="flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-slate-200 shadow-sm">
@@ -26,7 +31,7 @@ export function HospitalCard({
             src={hospital.featuredImage}
             alt={`${hospital.name}, ${hospital.city}`}
             loading="lazy"
-            className="h-full w-full object-cover"
+            className="pointer-events-none h-full w-full object-cover"
           />
         ) : hospital.logo ? (
           <div className="flex h-full items-center justify-center p-5">
@@ -61,7 +66,7 @@ export function HospitalCard({
         <div className="mt-auto pt-6">
           <Button asChild variant="primary" className="w-full justify-center">
             <Link
-              href={`/hospitals/${hospital.slug}`}
+              href={localizePath(`/hospitals/${hospital.slug}`, locale)}
               aria-label={`View details for ${hospital.name}`}
               data-analytics-content-type={sourceDiseaseSlug ? "disease" : undefined}
               data-analytics-disease={sourceDiseaseSlug}

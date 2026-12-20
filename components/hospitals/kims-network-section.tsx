@@ -1,9 +1,14 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRight, Building2, MapPin } from "lucide-react";
 
 import type { Hospital } from "@/lib/data/hospitals";
+import { localizePath } from "@/lib/i18n/config";
+import { useLocale } from "@/lib/i18n/provider";
 
 export function KimsNetworkSection({ hospitals }: { hospitals: Hospital[] }) {
+  const locale = useLocale();
   const kimsHospitals = hospitals.filter((hospital) => hospital.hospitalGroupSlug === "kims");
   const hospitalsByState = kimsHospitals.reduce<Record<string, Hospital[]>>((groups, hospital) => {
     (groups[hospital.state] ??= []).push(hospital);
@@ -26,7 +31,7 @@ export function KimsNetworkSection({ hospitals }: { hospitals: Hospital[] }) {
               </p>
             </div>
             <Link
-              href="/hospital-groups/kims"
+              href={localizePath("/hospital-groups/kims", locale)}
               className="inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-r from-blue-700 to-blue-600 px-6 py-3 text-sm font-bold text-white shadow-[0_12px_32px_rgba(29,78,216,0.2)] transition hover:-translate-y-0.5"
             >
               View Full KIMS Network
@@ -50,7 +55,7 @@ export function KimsNetworkSection({ hospitals }: { hospitals: Hospital[] }) {
                   {branches.map((hospital) => (
                     <li key={hospital.slug}>
                       <Link
-                        href={`/hospitals/${hospital.slug}`}
+                        href={localizePath(`/hospitals/${hospital.slug}`, locale)}
                         className="group flex items-center justify-between gap-3 rounded-xl border border-slate-100 px-3 py-3 text-sm font-semibold text-slate-700 transition hover:border-sky-200 hover:text-sky-700"
                         aria-label={`View ${hospital.name} hospital profile`}
                       >

@@ -6,6 +6,8 @@ import { motion } from "framer-motion";
 import { ArrowRight, Building2, MapPin } from "lucide-react";
 
 import { easeOutExpo } from "@/lib/motion";
+import { localizePath } from "@/lib/i18n/config";
+import { useLocale } from "@/lib/i18n/provider";
 
 type HospitalPartner = {
   id: string;
@@ -31,6 +33,7 @@ export function HospitalPartnersSection({
   title?: string;
   description?: string;
 }) {
+  const locale = useLocale();
   if (partners.length === 0) return null;
   return (
     <section className="section-shell pt-0">
@@ -48,7 +51,7 @@ export function HospitalPartnersSection({
                   // Plain img: hospital photos are SVG wrappers with embedded JPEG,
                   // which next/image optimizer rejects.
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={partner.featuredImage} alt={`${partner.name}, ${partner.city}`} loading="lazy" className="h-full w-full object-cover" />
+                  <img src={partner.featuredImage} alt={`${partner.name}, ${partner.city}`} loading="lazy" className="pointer-events-none h-full w-full object-cover" />
                 ) : partner.logo ? (
                   <div className="flex h-full items-center justify-center p-5"><Image src={partner.logo} alt={`${partner.name} logo`} width={120} height={70} loading="lazy" className="max-h-20 w-auto object-contain" /></div>
                 ) : (
@@ -60,14 +63,14 @@ export function HospitalPartnersSection({
                 <p className="mt-2 flex items-center gap-1.5 text-xs text-slate-500"><MapPin className="h-3.5 w-3.5" />{partner.city}, {partner.state}</p>
                 <p className="mt-3 text-sm leading-6 text-slate-600">{partner.shortDescription}</p>
                 <div className="mt-auto flex flex-col gap-2 pt-5">
-                  <Link href={`/hospitals/${partner.slug}`} className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-blue-700 to-blue-600 px-5 py-3 text-sm font-bold text-white">View Hospital <ArrowRight className="h-4 w-4" /></Link>
-                  <Link href="/contact" className="inline-flex items-center justify-center rounded-full border border-[#D6E8FF] bg-white px-5 py-3 text-sm font-bold text-[#0B1F4D]">Request Treatment</Link>
+                  <Link href={localizePath(`/hospitals/${partner.slug}`, locale)} className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-blue-700 to-blue-600 px-5 py-3 text-sm font-bold text-white">View Hospital <ArrowRight className="h-4 w-4" /></Link>
+                  <Link href={localizePath("/contact", locale)} className="inline-flex items-center justify-center rounded-full border border-[#D6E8FF] bg-white px-5 py-3 text-sm font-bold text-[#0B1F4D]">Request Treatment</Link>
                 </div>
               </div>
             </motion.article>
           ))}
         </div>
-        <div className="mt-10 text-center"><Link href="/hospitals" className="inline-flex items-center gap-2 rounded-full border border-[#D6E8FF] bg-white px-6 py-3 text-sm font-semibold text-[#1D4ED8]">View All Hospitals <ArrowRight className="h-4 w-4" /></Link></div>
+        <div className="mt-10 text-center"><Link href={localizePath("/hospitals", locale)} className="inline-flex items-center gap-2 rounded-full border border-[#D6E8FF] bg-white px-6 py-3 text-sm font-semibold text-[#1D4ED8]">View All Hospitals <ArrowRight className="h-4 w-4" /></Link></div>
       </div>
     </section>
   );
