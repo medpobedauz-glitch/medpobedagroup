@@ -348,7 +348,7 @@ Represent the KIMS relationship in content and valid linked entities, not with a
       "name": "MedPobeda Group MCHJ",
       "url": "https://medpobedagroup.uz",
       "logo": "https://medpobedagroup.uz/opengraph-image",
-      "email": "info@medpobedagroup.uz",
+      "email": "medpobedagroup@gmail.com",
       "telephone": "+998910124043",
       "description": "Tashkent-based medical tourism and healthcare collaboration company supporting treatment in India, international patient coordination, VIP medical concierge, and healthcare partnerships.",
       "areaServed": [
@@ -385,7 +385,7 @@ Represent the KIMS relationship in content and valid linked entities, not with a
           "@type": "ContactPoint",
           "contactType": "customer support",
           "telephone": "+998910124043",
-          "email": "info@medpobedagroup.uz",
+          "email": "medpobedagroup@gmail.com",
           "availableLanguage": ["English", "Russian", "Uzbek"],
           "areaServed": ["Uzbekistan", "Central Asia"]
         }

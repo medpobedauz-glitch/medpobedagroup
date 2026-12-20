@@ -68,7 +68,7 @@ export function TreatmentProfile({ treatment, hospitals, relatedTreatments, reco
 
       <section className="section-shell pt-0">
         <div className="container-wide">
-          <div className="text-center"><span className="section-kicker">Partner Hospitals</span><h2 className="mt-5 heading-section">Hospitals suitable for {treatment.name}</h2></div>
+          <div className="text-center"><span className="section-kicker">Hospitals in India</span><h2 className="mt-5 heading-section">Hospitals suitable for {treatment.name}</h2></div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{hospitals.map((hospital) => <HospitalCard key={hospital.id} hospital={hospital} />)}</div>
         </div>
       </section>

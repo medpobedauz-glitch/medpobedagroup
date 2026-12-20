@@ -137,7 +137,7 @@ const seeds: DoctorSeed[] = [
 ];
 
 function createDoctor(seed: DoctorSeed, index: number): Doctor {
-  const biography = `${seed.name} is a ${seed.specialization.toLowerCase()} specialist associated with ${seed.hospitalGroup} in ${seed.city}. This profile supports international patient discovery and MedPobeda Group consultation coordination.`;
+  const biography = `${seed.name} is a ${seed.specialization.toLowerCase()} specialist associated with ${seed.hospitalGroup} in ${seed.city}. This profile is shared for international patient information. The doctor practises at the hospital named above and is not part of the MedPobeda Group team; MedPobeda Group can coordinate a consultation enquiry with the hospital.`;
   return {
     id: seed.slug,
     ...seed,
@@ -165,7 +165,7 @@ function createDoctor(seed: DoctorSeed, index: number): Doctor {
     addedAt: new Date(Date.UTC(2026, 6, 28 - index)).toISOString(),
     seo: {
       title: `${seed.name} | ${seed.specialization} in India | MedPobeda Group`,
-      description: `Request a consultation with ${seed.name}, ${seed.specialization} specialist at ${seed.hospitalGroup}, through MedPobeda Group international patient support.`,
+      description: `Request a consultation enquiry for ${seed.name}, ${seed.specialization} specialist at ${seed.hospitalGroup}, coordinated through MedPobeda Group international patient support. Final acceptance is decided by the hospital.`,
       keywords: [seed.name, `${seed.name} appointment`, seed.specialization, seed.hospitalGroup, ...seed.treatments],
     },
   };
