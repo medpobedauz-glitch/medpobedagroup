@@ -56,7 +56,10 @@ export function createMetadata({
 }: CreateMetadataParams): Metadata {
   // Page titles often already end with "| MedPobeda Group"; the root layout
   // template appends the brand again, so strip it here to avoid duplication.
-  const cleanTitle = title.replace(/\s*\|\s*MedPobeda Group\s*$/i, "");
+  const cleanTitle = title
+    .replace(/^MedPobeda Group\s*\|\s*/i, "")
+    .replace(/\s*\|\s*MedPobeda Group(?=\s*(\||$))/gi, "")
+    .trim();
   const normalizedPath = locale ? stripLocaleFromPath(path) : path;
   const localizedPath = locale ? localizePath(normalizedPath, locale) : path;
   const url = absoluteUrl(localizedPath);
