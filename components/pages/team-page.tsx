@@ -20,21 +20,21 @@ type TeamMember = {
 
 const teamMembers: TeamMember[] = [
   {
-    name: "MedPobeda Leadership",
+    name: "Dr Ravi Jyran",
     role: "FOUNDER",
-    title: "Founder & CEO",
-    bio: "Established MedPobeda Group with a vision to bridge the gap between Central Asian patients and world-class Indian healthcare. Over 15 years of experience in international healthcare coordination.",
-    languages: ["English", "Russian", "Uzbek"],
-    specializations: ["Healthcare Strategy", "Hospital Partnerships", "International Relations"],
-    yearsExperience: 15,
-    initials: "MP",
+    title: "Founder, MedPobeda Group",
+    bio: "Founder of MedPobeda Group in Tashkent. Dr Ravi leads patient coordination between Central Asia and India — from first enquiry and medical report review to hospital selection, medical visa support, travel and follow-up after treatment.",
+    languages: ["English", "Russian", "Uzbek", "Hindi"],
+    specializations: ["Patient Coordination", "Hospital Selection", "Central Asia–India Care Pathway"],
+    yearsExperience: 0,
+    initials: "RJ",
     gradient: "from-blue-700 to-blue-500",
   },
   {
     name: "Patient Coordination Team",
     role: "COORDINATOR",
     title: "Senior Patient Coordinators",
-    bio: "Our coordinators handle every step of your medical journey — from initial consultation to post-treatment follow-up. Each coordinator specializes in specific medical specialties and regions.",
+    bio: "Our coordinators support every step of your medical journey — from initial consultation to post-treatment follow-up — and stay in touch with the patient, family and hospital throughout.",
     languages: ["English", "Russian", "Uzbek", "Kazakh"],
     specializations: ["Patient Navigation", "Hospital Liaison", "Treatment Planning"],
     yearsExperience: 8,
@@ -42,10 +42,10 @@ const teamMembers: TeamMember[] = [
     gradient: "from-blue-600 to-cyan-500",
   },
   {
-    name: "Medical Advisory Board",
+    name: "Case Review Support",
     role: "MEDICAL_ADVISOR",
-    title: "Medical Advisors",
-    bio: "Our medical advisors review patient cases, recommend appropriate specialists and hospitals, and ensure treatment plans meet international standards. They maintain relationships with leading Indian physicians.",
+    title: "Case Review & Specialist Matching",
+    bio: "We organise your medical reports and coordinate specialist opinions from hospitals in India, so treatment options and estimates can be compared before you decide. Clinical decisions always rest with the treating doctors.",
     languages: ["English", "Russian"],
     specializations: ["Clinical Review", "Treatment Matching", "Quality Assurance"],
     yearsExperience: 20,
@@ -56,7 +56,7 @@ const teamMembers: TeamMember[] = [
     name: "International Relations",
     role: "INTERNATIONAL_RELATIONS",
     title: "International Relations Team",
-    bio: "Manages partnerships with hospitals, coordinates visa processes, and ensures smooth communication between patients, hospitals, and our regional offices across Central Asia.",
+    bio: "Coordinates communication with hospitals in India, supports medical visa processes, and keeps patients, families and hospitals connected across Central Asia and India.",
     languages: ["English", "Russian", "Uzbek", "Kazakh", "Kyrgyz"],
     specializations: ["Hospital Relations", "Visa Coordination", "Cross-cultural Communication"],
     yearsExperience: 10,
@@ -67,7 +67,7 @@ const teamMembers: TeamMember[] = [
     name: "Regional Coordinators",
     role: "COORDINATOR",
     title: "Country-Specific Coordinators",
-    bio: "Dedicated coordinators in each served country who provide localized support in local languages, understand cultural nuances, and offer timezone-aligned assistance.",
+    bio: "Support for patients across Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan in local languages, with cultural understanding and timezone-aligned assistance from Tashkent.",
     languages: ["Local languages + English"],
     specializations: ["Local Patient Support", "Cultural Liaison", "In-country Logistics"],
     yearsExperience: 5,
@@ -77,8 +77,8 @@ const teamMembers: TeamMember[] = [
   {
     name: "Patient Support",
     role: "PATIENT_SUPPORT",
-    title: "24/7 Patient Support",
-    bio: "Round-the-clock support team available via WhatsApp, Telegram, and phone. We handle emergencies, answer queries, and provide reassurance throughout your treatment journey.",
+    title: "Patient Support",
+    bio: "Support available via WhatsApp, Telegram and phone throughout your treatment journey — for questions, updates and reassurance for patients and families.",
     languages: ["English", "Russian", "Uzbek"],
     specializations: ["Emergency Response", "Patient Assistance", "Follow-up Care"],
     yearsExperience: 5,
@@ -113,15 +113,15 @@ export function TeamPageContent() {
                 Meet the People Behind Your Care
               </h1>
               <p className="mt-5 body-lg mx-auto max-w-3xl">
-                A multidisciplinary team of medical coordinators, healthcare advisors, and international relations specialists — all dedicated to your healthcare journey.
+                A Tashkent-based coordination team led by our founder, dedicated to your healthcare journey between Central Asia and India.
               </p>
             </motion.div>
 
             <div className="mx-auto mt-10 grid max-w-3xl grid-cols-3 gap-4">
               <div className="rounded-2xl border border-[#D6E8FF] bg-white/80 p-4 text-center shadow-sm">
                 <Users className="mx-auto h-6 w-6 text-[#1D4ED8]" />
-                <p className="mt-2 font-display text-2xl font-bold text-[#0B1F4D]">30+</p>
-                <p className="text-xs text-slate-500">Team Members</p>
+                <p className="mt-2 font-display text-2xl font-bold text-[#0B1F4D]">Tashkent</p>
+                <p className="text-xs text-slate-500">Based in Uzbekistan</p>
               </div>
               <div className="rounded-2xl border border-[#D6E8FF] bg-white/80 p-4 text-center shadow-sm">
                 <Globe2 className="mx-auto h-6 w-6 text-cyan-500" />
@@ -130,8 +130,8 @@ export function TeamPageContent() {
               </div>
               <div className="rounded-2xl border border-[#D6E8FF] bg-white/80 p-4 text-center shadow-sm">
                 <Award className="mx-auto h-6 w-6 text-emerald-500" />
-                <p className="mt-2 font-display text-2xl font-bold text-[#0B1F4D]">15+</p>
-                <p className="text-xs text-slate-500">Years Experience</p>
+                <p className="mt-2 font-display text-2xl font-bold text-[#0B1F4D]">5</p>
+                <p className="text-xs text-slate-500">Central Asia Countries Served</p>
               </div>
             </div>
           </div>
@@ -165,7 +165,6 @@ export function TeamPageContent() {
                       <span className="inline-flex rounded-full bg-white/90 px-3 py-1 text-[0.6rem] font-bold uppercase tracking-[0.18em] text-[#1D4ED8] shadow-sm">
                         {roleLabels[member.role] ?? member.role}
                       </span>
-                      <p className="mt-1 text-xs text-slate-500">{member.yearsExperience}+ years experience</p>
                     </div>
                   </div>
                 </div>
@@ -208,7 +207,7 @@ export function TeamPageContent() {
                 { title: "Patient First", desc: "Every decision we make prioritizes patient safety, comfort, and outcomes." },
                 { title: "Transparency", desc: "Honest pricing, clear communication, no hidden fees or surprises." },
                 { title: "Cultural Sensitivity", desc: "We understand and respect the cultural needs of Central Asian patients." },
-                { title: "24/7 Availability", desc: "Round-the-clock support because healthcare emergencies don't wait." },
+                { title: "Responsive Support", desc: "Reachable on WhatsApp and Telegram, because patient questions don't wait." },
               ].map((value) => (
                 <div key={value.title} className="rounded-2xl bg-white/80 p-5 text-left shadow-sm">
                   <p className="text-sm font-bold text-[#0B1F4D]">{value.title}</p>

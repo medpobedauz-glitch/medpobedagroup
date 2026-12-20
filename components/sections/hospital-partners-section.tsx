@@ -22,9 +22,9 @@ type HospitalPartner = {
 
 export function HospitalPartnersSection({
   partners,
-  eyebrow = "Our Partner Network",
-  title = "World-Class Hospital Partners",
-  description = "We collaborate with trusted hospitals across India, each equipped to support international patient journeys.",
+  eyebrow = "Hospitals in India",
+  title = "Leading Hospitals We Coordinate With",
+  description = "We coordinate treatment enquiries with leading hospitals across India, each equipped to support international patient journeys. Final hospital selection is always made with the patient.",
 }: {
   partners: HospitalPartner[];
   eyebrow?: string;
@@ -58,7 +58,7 @@ export function HospitalPartnersSection({
             </motion.article>
           ))}
         </div>
-        <div className="mt-10 text-center"><Link href="/hospitals" className="inline-flex items-center gap-2 rounded-full border border-[#D6E8FF] bg-white px-6 py-3 text-sm font-semibold text-[#1D4ED8]">View All Partner Hospitals <ArrowRight className="h-4 w-4" /></Link></div>
+        <div className="mt-10 text-center"><Link href="/hospitals" className="inline-flex items-center gap-2 rounded-full border border-[#D6E8FF] bg-white px-6 py-3 text-sm font-semibold text-[#1D4ED8]">View All Hospitals <ArrowRight className="h-4 w-4" /></Link></div>
       </div>
     </section>
   );

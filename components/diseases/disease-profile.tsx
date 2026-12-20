@@ -726,7 +726,7 @@ function CarePathway({ disease }: { disease: Disease }) {
       href: primaryHospital
         ? `/hospitals/${primaryHospital}`
         : "/hospitals",
-      detail: "Explore partner hospitals",
+      detail: "Explore hospitals in India",
       event: "hospital_referral" as const,
     },
     {

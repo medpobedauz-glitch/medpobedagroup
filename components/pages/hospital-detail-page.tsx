@@ -45,7 +45,7 @@ export function HospitalDetailPageContent({ hospital }: HospitalDetailPageProps)
                 className="p-6 sm:p-8 lg:p-12"
               >
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="section-kicker">Partner Hospital</span>
+                  <span className="section-kicker">Hospital in India</span>
                   {hospital.accreditations.slice(0, 3).map((acc) => (
                     <span
                       key={acc}
@@ -177,7 +177,7 @@ export function HospitalDetailPageContent({ hospital }: HospitalDetailPageProps)
             <span className="section-kicker">Specialties</span>
             <h2 className="mt-5 heading-section">Medical Specialties at {hospital.shortName || hospital.name}</h2>
             <p className="mt-4 body-lg mx-auto">
-              Our partner hospital specializes in the following medical fields with experienced doctors and advanced technology.
+              This hospital specializes in the following medical fields with experienced doctors and advanced technology. MedPobeda Group coordinates enquiries and case communication with hospitals in India; treatment decisions rest with the hospital and patient.
             </p>
           </motion.div>
 

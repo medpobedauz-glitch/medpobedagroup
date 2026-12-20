@@ -225,7 +225,7 @@ export function SeoServicePageRenderer({ page, locale, messages }: SeoServicePag
 
           <div className="text-sm text-slate-600">
             <p>
-              Email: <a href="mailto:info@medpobedagroup.uz" className="text-blue-600 hover:underline">info@medpobedagroup.uz</a>
+              Email: <a href="mailto:medpobedagroup@gmail.com" className="text-blue-600 hover:underline">medpobedagroup@gmail.com</a>
             </p>
           </div>
         </div>
