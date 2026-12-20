@@ -158,17 +158,11 @@
   },
   "routes": {
     "home": {
-      "title": "MedPobeda Group | Medical Tourism & Healthcare Partnerships in Uzbekistan",
-      "description": "MedPobeda Group is a Tashkent-based healthcare collaboration platform supporting medical tourism, international patient assistance, hospital partnerships, and student mobility between Uzbekistan, India, and global healthcare institutions.",
-      "keywords": [
-        "MedPobeda Group",
-        "Medical Tourism",
-        "Partnerships",
-        "International Patients",
-        "Student Mobility"
-      ],
-      "openGraphTitle": "MedPobeda Group | Medical Tourism & Healthcare Partnerships in Uzbekistan",
-      "openGraphDescription": "MedPobeda Group is a Tashkent-based healthcare collaboration platform supporting medical tourism, international patient assistance, hospital partnerships, and student mobility between Uzbekistan, India, and global healthcare institutions."
+      "title": "Treatment in India from Uzbekistan | Tashkent",
+      "description": "Treatment in India from Uzbekistan and Central Asia: MedPobeda Group in Tashkent helps with hospital and doctor selection in India, second medical opinion, medical visa, interpreter and patient support. WhatsApp: +998 91 012 40 43.",
+      "keywords": ["treatment in India from Uzbekistan", "medical treatment in India from Uzbekistan", "medical tourism Uzbekistan to India", "medical visa India from Uzbekistan", "second medical opinion India", "MedPobeda Group"],
+      "openGraphTitle": "Treatment in India from Uzbekistan | MedPobeda Group, Tashkent",
+      "openGraphDescription": "MedPobeda Group, Tashkent: hospital and doctor selection in India, second opinion on your documents, medical visa, interpreter and support for patients from Uzbekistan and Central Asia."
     },
     "about": {
       "title": "About MedPobeda Group",
@@ -1074,7 +1068,7 @@
     "defaultTitle": "MedPobeda Group | Walking with you to better healthcare",
     "socialPreviewAlt": "MedPobeda Group social preview",
     "location": "Tashkent, Uzbekistan",
-    "contactEmailFallback": "info@medpobedagroup.uz",
+    "contactEmailFallback": "medpobedagroup@gmail.com",
     "contactPhoneFallback": "+998 91 012 40 43",
     "socialLabels": [
       "LinkedIn",
@@ -3184,9 +3178,9 @@
         "hero": {
           "eyebrow": "KIMS Hospitals India",
           "title": "Structured access discussions for KIMS Hospitals India from Uzbekistan",
-          "description": "MedPobeda Group MCHJ is positioned as the exclusive strategic healthcare partner in Uzbekistan for KIMS Hospitals India, supporting patient communication, hospital introductions, and responsible institutional dialogue from Tashkent.",
+          "description": "MedPobeda Group MCHJ, based in Tashkent, coordinates treatment enquiries from Uzbekistan and Central Asia with leading hospitals in India, including KIMS Hospitals. We support patient communication and responsible institutional dialogue.",
           "highlights": [
-            "Exclusive strategic partner positioning in Uzbekistan",
+            "Tashkent-based treatment coordination for Central Asia patients",
             "Tashkent-based communication route",
             "Patient and institution enquiry handling",
             "Multilingual coordination for cross-border discussion"
@@ -3220,7 +3214,7 @@
           "items": [
             {
               "question": "Does MedPobeda Group own or operate KIMS Hospitals India?",
-              "answer": "No. MedPobeda Group does not own or operate KIMS Hospitals India. It serves as a healthcare coordination and strategic access partner in Uzbekistan according to its public positioning."
+              "answer": "No. MedPobeda Group does not own or operate KIMS Hospitals India. MedPobeda Group is a Tashkent-based healthcare coordination company that helps patients communicate with hospitals in India. It does not represent KIMS Hospitals India exclusively."
             },
             {
               "question": "Can patients use this page to begin a treatment inquiry related to KIMS Hospitals India?",

@@ -48,7 +48,18 @@ export function generateMetadata({ params }: PageProps): Metadata {
       "MedPobeda Group",
     ],
     authors: [{ name: "MedPobeda Group editorial team" }],
-    alternates: { canonical },
+    alternates:
+      page.slug === "hindistonda-davolanish"
+        ? {
+            canonical,
+            languages: {
+              uz: canonical,
+              ru: `${SITE_URL}/ru/lechenie-v-indii-iz-uzbekistana`,
+              en: `${SITE_URL}/en/treatment-in-india-from-uzbekistan`,
+              "x-default": `${SITE_URL}/en/treatment-in-india-from-uzbekistan`,
+            },
+          }
+        : { canonical },
     openGraph: {
       type: "article",
       locale: "uz_UZ",

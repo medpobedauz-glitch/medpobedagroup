@@ -43,8 +43,18 @@ export function SiteFooter() {
   const whatsappHref = getWhatsAppUrl(messages.chrome.footer.whatsAppMessage);
   const telegramHref = getTelegramUrl(messages.chrome.footer.whatsAppMessage);
   const footerSocialLinks = Object.entries(siteConfig.socialLinks).filter(([, url]) => Boolean(url));
+  const moneyPage =
+    locale === "ru"
+      ? { href: "/ru/lechenie-v-indii-iz-uzbekistana", label: "Лечение в Индии из Узбекистана" }
+      : locale === "uz"
+        ? { href: "/uz/hindistonda-davolanish", label: "Hindistonda davolanish" }
+        : {
+            href: "/en/treatment-in-india-from-uzbekistan",
+            label: "Treatment in India from Uzbekistan",
+          };
   const footerNavigation = [
     { href: "/", label: messages.chrome.navigation.home },
+    moneyPage,
     { href: "/medical-tourism", label: messages.chrome.navigation.medicalTourism },
     { href: "/treatments", label: messages.chrome.navigation.treatments },
     { href: "/hospitals", label: messages.chrome.navigation.hospitals },
@@ -106,7 +116,11 @@ export function SiteFooter() {
             {footerNavigation.map((item) => (
               <Link
                 key={item.href}
-                href={localizePath(item.href, locale)}
+                href={
+                  item.href === moneyPage.href
+                    ? item.href
+                    : localizePath(item.href, locale)
+                }
                 className="text-sm text-sky-100/82 transition hover:text-white"
               >
                 {item.label}

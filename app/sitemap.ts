@@ -20,6 +20,12 @@ import { prisma } from "@/lib/prisma";
 import { publicRoutes } from "@/lib/site";
 import { uzMedicalSeoPages } from "@/lib/uz-medical-seo-pages";
 
+// kk/ky/tg/tk pages currently serve Russian fallback copy; keep them out
+// of the sitemap until genuine translations exist.
+const seoLocales = locales.filter((locale) =>
+  ["uz", "en", "ru"].includes(locale),
+);
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const uzGuideLastModified = new Date("2026-07-26T00:00:00.000Z");
   const staticExtraRoutes: MetadataRoute.Sitemap = [
@@ -28,6 +34,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly",
       priority: 0.5,
     },
+    {
+      url: absoluteUrl("/ru/lechenie-v-indii-iz-uzbekistana"),
+      changeFrequency: "weekly" as const,
+      priority: 0.95,
+    },
     ...uzMedicalSeoPages.map((page) => ({
       url: absoluteUrl(`/uz/${page.slug}`),
       lastModified: uzGuideLastModified,
@@ -35,7 +46,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.82,
     })),
   ];
-  const blogTaxonomySets = await Promise.all(locales.map((locale) => getBlogTaxonomy(locale)));
+  const blogTaxonomySets = await Promise.all(seoLocales.map((locale) => getBlogTaxonomy(locale)));
   const blogCategorySlugs = Array.from(
     new Set(blogTaxonomySets.flatMap((taxonomy) => taxonomy.categories.map((category) => category.slug))),
   );
@@ -120,7 +131,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       }];
     }
 
-    return locales.map((locale) => ({
+    return seoLocales.map((locale) => ({
         url: absoluteUrl(localizePath(route, locale)),
         changeFrequency: getChangeFrequency(route),
         // Use the same priority logic for all locales.
@@ -137,7 +148,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...patientSupportPaths,
     ...blogCategoryPaths,
   ].flatMap((route) =>
-    locales.map((locale) => ({
+    seoLocales.map((locale) => ({
       url: absoluteUrl(localizePath(route, locale)),
       changeFrequency: "monthly" as const,
       priority:
@@ -183,7 +194,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...staticExtraRoutes,
     ...structuredDetailRoutes,
     ...blogPosts.flatMap((post) =>
-      locales.map((locale) => ({
+      seoLocales.map((locale) => ({
         url: absoluteUrl(localizePath(`/blog/${post.slug}`, locale)),
         lastModified: post.updatedAt,
         changeFrequency: "monthly" as const,

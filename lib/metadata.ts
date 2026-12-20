@@ -65,12 +65,18 @@ export function createMetadata({
   const url = absoluteUrl(localizedPath);
   const seoImage = resolveSeoImage(normalizedPath, image);
   const imageUrl = absoluteUrl(seoImage.src);
+  // Only ru/uz/en carry genuine translations; kk/ky/tg/tk currently fall
+  // back to Russian copy, so they are excluded from hreflang until real
+  // translations exist (duplicate hreflang targets hurt indexation).
+  const hreflangLocales = locales.filter((item) =>
+    ["uz", "en", "ru"].includes(item),
+  );
   const alternates = locale
     ? {
         canonical: url,
         languages: Object.fromEntries(
           [
-            ...locales.map((item) => [
+            ...hreflangLocales.map((item) => [
               localeHreflangMap[item],
               absoluteUrl(localizePath(normalizedPath, item)),
             ]),

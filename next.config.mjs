@@ -10,6 +10,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/international-patient-services",
+        destination: "/en/international-patient-care",
+        permanent: true,
+      },
+      {
         source: "/:locale(uz|ky|en|kk|tg|tk|ru)/medical-tourism",
         destination: "/:locale/international-patient-care",
         permanent: true,

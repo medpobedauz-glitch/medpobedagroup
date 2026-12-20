@@ -158,17 +158,11 @@
   },
   "routes": {
     "home": {
-      "title": "Premium xalqaro sog'liqni saqlash ko'prigi",
-      "description": "MedPobeda Group — Toshkentda joylashgan sog‘liqni saqlash hamkorlik platformasi bo‘lib, O‘zbekiston, Hindiston va xalqaro tibbiyot muassasalari o‘rtasida tibbiy turizm, xalqaro bemorlarga yordam, shifoxona hamkorliklari va talaba mobilligini qo‘llab-quvvatlaydi.",
-      "keywords": [
-        "MedPobeda Group",
-        "Tibbiy turizm",
-        "Hamkorliklar",
-        "Xalqaro bemorlar",
-        "Talabalar mobiliteti"
-      ],
-      "openGraphTitle": "Premium xalqaro sog'liqni saqlash ko'prigi",
-      "openGraphDescription": "MedPobeda Group — Toshkentda joylashgan sog‘liqni saqlash hamkorlik platformasi bo‘lib, O‘zbekiston, Hindiston va xalqaro tibbiyot muassasalari o‘rtasida tibbiy turizm, xalqaro bemorlarga yordam, shifoxona hamkorliklari va talaba mobilligini qo‘llab-quvvatlaydi."
+      "title": "Hindistonda davolanish | Toshkent",
+      "description": "Hindistonda davolanish O‘zbekiston va Markaziy Osiyo bemorlari uchun: Toshkentdagi MedPobeda Group Hindistonda kasalxona va shifokor tanlash, ikkinchi tibbiy fikr, tibbiy viza, tarjimon va hamrohlikda yordam beradi. WhatsApp: +998 91 012 40 43.",
+      "keywords": ["Hindistonda davolanish", "Hindistonda davolanish narxlari", "Hindiston tibbiy vizasi", "Toshkentdan Hindistonga davolanishga", "ikkinchi tibbiy fikr", "MedPobeda Group"],
+      "openGraphTitle": "Hindistonda davolanish — MedPobeda Group, Toshkent",
+      "openGraphDescription": "MedPobeda Group, Toshkent: Hindistonda kasalxona va shifokor tanlash, hujjatlar bo‘yicha ikkinchi tibbiy fikr, tibbiy viza, tarjimon va hamrohlik."
     },
     "about": {
       "title": "MedPobeda Group haqida",
@@ -1100,7 +1094,7 @@
     "defaultTitle": "MedPobeda Group | O‘zbekistonda tibbiy turizm va sog‘liqni saqlash hamkorliklari",
     "socialPreviewAlt": "MedPobeda Group ijtimoiy ko'rish",
     "location": "Tashkent, Uzbekistan",
-    "contactEmailFallback": "info@medpobedagroup.uz",
+    "contactEmailFallback": "medpobedagroup@gmail.com",
     "contactPhoneFallback": "+998 91 012 40 43",
     "socialLabels": [
       "LinkedIn",
@@ -3103,9 +3097,9 @@
         "hero": {
           "eyebrow": "KIMS Hospitals India",
           "title": "Oʻzbekistondan KIMS Hospitals India bo‘yicha tartibli kirish muhokamalari",
-          "description": "MedPobeda Group MCHJ Oʻzbekistonda KIMS Hospitals India uchun eksklyuziv strategik sogʻliqni saqlash hamkori sifatida pozitsiyalanadi va Toshkentdan turib bemor muloqoti, shifoxona bilan tanishtirish va mas’ul institutsional dialogni qoʻllab-quvvatlaydi.",
+          "description": "Toshkentda joylashgan MedPobeda Group MCHJ Oʻzbekiston va Markaziy Osiyodan kelgan davolanish so‘rovlarini Hindistonning yetakchi shifoxonalari, jumladan KIMS Hospitals bilan muvofiqlashtiradi hamda bemor muloqoti va mas’ul institutsional dialogni qoʻllab-quvvatlaydi.",
           "highlights": [
-            "Oʻzbekistondagi eksklyuziv strategik pozitsiya",
+            "Markaziy Osiyo bemorlari uchun Toshkentdan davolanishni muvofiqlashtirish",
             "Toshkentdan aloqa yo‘li",
             "Bemor va muassasa so‘rovlarini boshqarish",
             "Transchegaraviy muloqot uchun ko‘p tilli koordinatsiya"
@@ -3139,7 +3133,7 @@
           "items": [
             {
               "question": "MedPobeda Group KIMS Hospitals Indiaga egalik qiladimi yoki uni boshqaradimi?",
-              "answer": "Yo‘q. MedPobeda Group KIMS Hospitals Indiaga egalik qilmaydi va uni boshqarmaydi. Kompaniya ommaviy pozitsiyasiga ko‘ra O‘zbekistonda koordinatsion va strategik access partner sifatida faoliyat yuritadi."
+              "answer": "Yo‘q. MedPobeda Group KIMS Hospitals Indiaga egalik qilmaydi va uni boshqarmaydi. MedPobeda Group — bemorlarga Hindiston shifoxonalari bilan muloqot qilishda yordam beradigan Toshkentdagi davolanishni muvofiqlashtirish kompaniyasi. U KIMS Hospitals Indiani eksklyuziv tarzda ifodalamaydi."
             },
             {
               "question": "Bemorlar ushbu sahifa orqali KIMS Hospitals India bilan bog‘liq davolanish so‘rovini boshlay oladimi?",
